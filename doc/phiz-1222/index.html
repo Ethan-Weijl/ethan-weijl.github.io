@@ -51,8 +51,13 @@
     .owner + .owner { margin-top: 1.8rem; }
     h2 { font-size: 1.25rem; margin-bottom: .55rem; }
     h2 small { margin-left: .35rem; }
+    .sync-detail { margin-top: 1.1rem; }
+    .sync-detail h3 { margin: 0 0 .4rem; font-size: 1rem; }
+    .sync-detail small, .sync-detail p { color: var(--muted); }
+    .sync-detail p { margin: 0 0 .55rem; }
     .table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: .65rem; background: var(--surface); }
     table { border-spacing: 0; table-layout: fixed; width: 100%; min-width: 1234px; }
+    .sync-table { min-width: 770px; }
     thead th { background: var(--heading); border-bottom: 1px solid var(--border); }
     th, td { padding: .6rem .62rem; font-size: .875rem; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
     tbody tr { --row: var(--surface); background: var(--row); }
@@ -76,7 +81,7 @@
       .toolbar, .skip, .scroll-note { display: none; }
       header, main, footer { padding-block: .5rem; }
       .table-scroll { overflow: visible; border-radius: 0; }
-      table { min-width: 0; }
+      table, .sync-table { min-width: 0; }
       col { width: auto !important; }
       th, td, code { font-size: 9pt; }
       td, th { padding: .25rem; }
@@ -94,7 +99,7 @@
       <h1>PHIZ Flutter B2B PHIZ-1222 已合并 PR 清单</h1>
       <p class="scope">截至 <strong>2026-12-21（北京时间）</strong>，本页收录 Kai、Ethan、Bing、BingQiao 创建的 <strong>34 条已合并 PR</strong>，目标分支为 <code>release/PHIZ-1222-version</code>。每组按合并时间从新到旧排列。 <a href="https://github.com/phiz-general/phiz-flutter/tree/release/PHIZ-1222-version" target="_blank" rel="noopener noreferrer">查看发布分支</a></p>
       <div class="toolbar">
-        <nav aria-label="按创建人跳转"><a href="#kai">Kai <span>8 条</span></a><a href="#ethan">Ethan <span>13 条</span></a><a href="#bing">Bing <span>10 条</span></a><a href="#bingqiao">BingQiao <span>3 条</span></a></nav>
+        <nav aria-label="按创建人跳转"><a href="#kai">Kai <span>8 条</span></a><a href="#ethan">Ethan <span>13 条</span></a><a href="#bing">Bing <span>10 条</span></a><a href="#bingqiao">BingQiao <span>3 条 PR · 5 张同步工单</span></a></nav>
         <div class="actions"><button type="button" id="theme-button">切换主题</button><button type="button" id="print-button">打印清单</button></div>
       </div>
     </div>
@@ -102,7 +107,7 @@
   <main class="container" id="pr-list">
     <div class="notes">
       <p>表中创建和合并时间均为 2026 年北京时间。这 34 条 PR 均由各自的创建人合并。</p>
-      <p>本次补查 B2B-406 下的 32 张直属工单。仅新增 GitHub 显示已合并、且对应修复 PR 的目标分支为 <code>release/PHIZ-1222-version</code> 的记录。Jira 栏列出与各 PR 改动对应的工单编号。历史编号 PHIZ-2310 已迁为 B2B-146，POP-299 已迁为 B2B-299。</p>
+      <p>主表按 GitHub 记录列出直接合入 <code>release/PHIZ-1222-version</code> 的 PR。经发布分支同步带入的工单在对应人员分组注明原修复 PR 和同步 PR，按工单展示。历史编号 PHIZ-2310 已迁为 B2B-146，POP-299 已迁为 B2B-299。</p>
       <p class="scroll-note">左右滑动表格可查看全部列。</p>
     </div>
 
@@ -175,7 +180,7 @@
     </section>
 
     <section class="owner" aria-labelledby="bingqiao">
-      <h2 id="bingqiao">BingQiao <small>3 条</small></h2>
+      <h2 id="bingqiao">BingQiao <small>3 条 PR · 5 张同步工单</small></h2>
       <div class="table-scroll" role="region" aria-labelledby="bingqiao" tabindex="0">
         <table aria-labelledby="bingqiao">
           <colgroup><col style="width:67px"><col style="width:248px"><col style="width:157px"><col style="width:80px"><col style="width:110px"><col style="width:203px"><col style="width:159px"><col style="width:105px"><col style="width:105px"></colgroup>
@@ -184,6 +189,23 @@
             <tr><th scope="row"><a href="https://github.com/phiz-general/phiz-flutter/pull/1723" target="_blank" rel="noopener noreferrer">#1723</a></th><td>feat(b2b): [PHIZ-2310] 优化通用乐观更新重试调度器并支持跨重启及网络恢复补发</td><td><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-457" target="_blank" rel="noopener noreferrer">B2B-457</a></span>、<wbr><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-459" target="_blank" rel="noopener noreferrer">B2B-459</a></span>、<wbr><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-146" target="_blank" rel="noopener noreferrer">B2B-146</a> <small>（原关联史诗）</small></span></td><td><span class="merged">已合并</span></td><td><code>zeropercenthappy</code></td><td><code>feat/PHIZ-2310-Optimistic-Updates</code></td><td><code>release/PHIZ-1222-version</code></td><td class="time">12-08 16:52</td><td class="time">12-09 11:57</td></tr>
             <tr><th scope="row"><a href="https://github.com/phiz-general/phiz-flutter/pull/1699" target="_blank" rel="noopener noreferrer">#1699</a></th><td>fix(b2b): [PHIZ-2310] 对齐商户号与个人号会话认证蓝标图片资源</td><td><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-477" target="_blank" rel="noopener noreferrer">B2B-477</a></span>、<wbr><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-146" target="_blank" rel="noopener noreferrer">B2B-146</a> <small>（原关联史诗）</small></span></td><td><span class="merged">已合并</span></td><td><code>zeropercenthappy</code></td><td><code>feat/PHIZ-2310-BA-BingQiao</code></td><td><code>release/PHIZ-1222-version</code></td><td class="time">12-07 17:26</td><td class="time">12-08 09:36</td></tr>
             <tr><th scope="row"><a href="https://github.com/phiz-general/phiz-flutter/pull/1665" target="_blank" rel="noopener noreferrer">#1665</a></th><td>fix(business_account): [PHIZ-2310] 移除商业号模块长按 Tooltip 提示</td><td><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-460" target="_blank" rel="noopener noreferrer">B2B-460</a></span>、<wbr><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-472" target="_blank" rel="noopener noreferrer">B2B-472</a></span>、<wbr><span class="jira-item"><a href="https://phiz.atlassian.net/browse/B2B-146" target="_blank" rel="noopener noreferrer">B2B-146</a> <small>（原关联史诗）</small></span></td><td><span class="merged">已合并</span></td><td><code>zeropercenthappy</code></td><td><code>fix/PHIZ-2310-Tooltip</code></td><td><code>release/PHIZ-1222-version</code></td><td class="time">12-04 01:18</td><td class="time">12-07 14:42</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sync-detail">
+        <h3 id="bingqiao-sync">随 #1675 同步进 1222 <small>5 张工单</small></h3>
+        <p>原修复 PR 均由 <code>zeropercenthappy</code> 创建，先合入 <code>feat/PHIZ-2310-Business-Account</code>。发布同步 PR <a href="https://github.com/phiz-general/phiz-flutter/pull/1675" target="_blank" rel="noopener noreferrer">#1675</a> 将对应改动带入 <code>release/PHIZ-1222-version</code>，在主表中已计为一条 PR。</p>
+      </div>
+      <div class="table-scroll" role="region" aria-labelledby="bingqiao-sync" tabindex="0">
+        <table class="sync-table" aria-labelledby="bingqiao-sync">
+          <colgroup><col style="width:125px"><col style="width:295px"><col style="width:112px"><col style="width:112px"><col style="width:126px"></colgroup>
+          <thead><tr><th scope="col">Jira 工单</th><th scope="col">修复内容</th><th scope="col">原修复 PR</th><th scope="col">发布同步 PR</th><th scope="col">合入 1222 时间</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://phiz.atlassian.net/browse/B2B-461" target="_blank" rel="noopener noreferrer">B2B-461</a></th><td>商户号停用信息页</td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1561" target="_blank" rel="noopener noreferrer">#1561</a></td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1675" target="_blank" rel="noopener noreferrer">#1675</a></td><td class="time"><time datetime="2026-12-04T11:54:58Z">12-04 19:54</time></td></tr>
+            <tr><th scope="row"><a href="https://phiz.atlassian.net/browse/B2B-464" target="_blank" rel="noopener noreferrer">B2B-464</a></th><td>资料页刷新失败后的重试提示</td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1602" target="_blank" rel="noopener noreferrer">#1602</a></td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1675" target="_blank" rel="noopener noreferrer">#1675</a></td><td class="time"><time datetime="2026-12-04T11:54:58Z">12-04 19:54</time></td></tr>
+            <tr><th scope="row"><a href="https://phiz.atlassian.net/browse/B2B-465" target="_blank" rel="noopener noreferrer">B2B-465</a></th><td>页面跳转产生空路由日志</td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1648" target="_blank" rel="noopener noreferrer">#1648</a></td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1675" target="_blank" rel="noopener noreferrer">#1675</a></td><td class="time"><time datetime="2026-12-04T11:54:58Z">12-04 19:54</time></td></tr>
+            <tr><th scope="row"><a href="https://phiz.atlassian.net/browse/B2B-466" target="_blank" rel="noopener noreferrer">B2B-466</a></th><td>资料页下拉交互</td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1602" target="_blank" rel="noopener noreferrer">#1602</a></td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1675" target="_blank" rel="noopener noreferrer">#1675</a></td><td class="time"><time datetime="2026-12-04T11:54:58Z">12-04 19:54</time></td></tr>
+            <tr><th scope="row"><a href="https://phiz.atlassian.net/browse/B2B-467" target="_blank" rel="noopener noreferrer">B2B-467</a></th><td>消息权限管理页状态栏样式</td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1602" target="_blank" rel="noopener noreferrer">#1602</a></td><td><a href="https://github.com/phiz-general/phiz-flutter/pull/1675" target="_blank" rel="noopener noreferrer">#1675</a></td><td class="time"><time datetime="2026-12-04T11:54:58Z">12-04 19:54</time></td></tr>
           </tbody>
         </table>
       </div>
